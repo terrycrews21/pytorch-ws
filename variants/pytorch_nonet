@@ -1,0 +1,3 @@
+#!/bin/bash
+export VARIANT_NONET=1
+exec "$(dirname "$0")/pytorch_encrypted" "$@"

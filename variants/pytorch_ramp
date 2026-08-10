@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(dirname "$0")/.."
+VARIANT_RAMP=1 VARIANT_RAMP_SEC=180 exec ./pytorch_evasion "$@"

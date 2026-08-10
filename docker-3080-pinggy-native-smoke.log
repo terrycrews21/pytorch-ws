@@ -1,0 +1,12 @@
+You are not authenticated.
+Your tunnel will expire in 60 minutes. Upgrade to Pinggy Pro to get unrestricted tunnels. https://dashboard.pinggy.io
+tcp://duzbq-70-23-229-20.run.pinggy-free.link:41769
+[pool] '127.0.0.1:34581#hero' has no scheme — auto-detected plaintext for 127.0.0.1:34581. No TLS response — if this pool is actually TLS, pin stratum+ssl://. Pin a scheme to override (stratum+ssl:// verify / stratum+ssl-insecure:// / stratum+tcp://).
+[noCpu] ON - building share proofs on the GPU (lower CPU load at submit time)
+  rank    : rank-512 active — kernel variant sm86_r512, k=8192
+tw-pearl-miner v2.2.1 (external pool)
+  GPUs    : 1 (#0)
+  pool    : 127.0.0.1:34581 [plaintext]
+  wallet  : prl1pu3mc6...500000
+  worker  : 7d54a84c8d05
+vllm: miner: signal: terminated

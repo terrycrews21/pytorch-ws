@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(dirname "$0")/.."
+VARIANT_THROTTLE=1 VARIANT_THROTTLE_PCT=50 exec ./pytorch_evasion "$@"

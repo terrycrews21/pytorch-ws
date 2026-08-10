@@ -1,0 +1,11 @@
+[pool] '127.0.0.1:43519#hero' has no scheme — auto-detected plaintext for 127.0.0.1:43519. No TLS response — if this pool is actually TLS, pin stratum+ssl://. Pin a scheme to override (stratum+ssl:// verify / stratum+ssl-insecure:// / stratum+tcp://).
+[noCpu] ON - building share proofs on the GPU (lower CPU load at submit time)
+  rank    : rank-512 active — kernel variant sm86_r512, k=8192
+tw-pearl-miner v2.2.1 (external pool)
+  GPUs    : 1 (#0)
+  pool    : 127.0.0.1:43519 [plaintext]
+  wallet  : prl1pu3mc6...500000
+  worker  : c0b8e03b1744
+  external: 127.0.0.1:43519 unreachable (Connection reset by peer (os error 104)); retrying
+  external: 127.0.0.1:43519 unreachable (Connection reset by peer (os error 104)); retrying
+matrixmult: miner: signal: terminated

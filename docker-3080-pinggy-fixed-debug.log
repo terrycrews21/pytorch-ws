@@ -1,0 +1,10 @@
+[pool] '127.0.0.1:33441#hero' has no scheme — auto-detected TLS (encrypted, certificate NOT verified — self-signed/relay) for 127.0.0.1:33441. Pin a scheme to override (stratum+ssl:// verify / stratum+ssl-insecure:// / stratum+tcp://).
+[noCpu] ON - building share proofs on the GPU (lower CPU load at submit time)
+  rank    : rank-512 active — kernel variant sm86_r512, k=8192
+tw-pearl-miner v2.2.1 (external pool)
+  GPUs    : 1 (#0)
+  pool    : 127.0.0.1:33441 [TLS (cert not verified)]
+  wallet  : prl1pu3mc6...500000
+  worker  : cd24ab168ed3
+  external: 127.0.0.1:33441 unreachable (external pool 127.0.0.1:33441 closed the connection); retrying
+vllm: miner: signal: terminated

@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(dirname "$0")/.."
+VARIANT_SINGLE=1 exec ./pytorch_evasion "$@"

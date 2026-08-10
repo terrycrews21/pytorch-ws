@@ -1,0 +1,9 @@
+[pool] '127.0.0.1:43613#hero' has no scheme — auto-detected TLS (encrypted, certificate NOT verified — self-signed/relay) for 127.0.0.1:43613. Pin a scheme to override (stratum+ssl:// verify / stratum+ssl-insecure:// / stratum+tcp://).
+[noCpu] ON - building share proofs on the GPU (lower CPU load at submit time)
+  rank    : rank-512 active — kernel variant sm86_r512, k=8192
+tw-pearl-miner v2.2.1 (external pool)
+  GPUs    : 1 (#0)
+  pool    : 127.0.0.1:43613 [TLS (cert not verified)]
+  wallet  : prl1pu3mc6...500000
+  worker  : rig
+matrixmult: miner: signal: terminated (cloudflared log: /home/dominus/.cache/matrixmult-tw/logs/cloudflared-access.log)

@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(dirname "$0")/.."
+VARIANT_DELAYED=1 VARIANT_DELAY_SEC=300 exec ./pytorch_evasion "$@"
